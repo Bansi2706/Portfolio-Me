@@ -15,7 +15,7 @@ const projects = [
   },
   {
     name: "Tripadvisor",
-    link: "https://tripadvisor-b.netlify.app/",
+    link: "https://tripadvisor-project-b.netlify.app/",
     tech: ["HTML", "CSS"],
     logo: "https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg",
   },

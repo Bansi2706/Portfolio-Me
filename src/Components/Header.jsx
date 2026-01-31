@@ -120,7 +120,7 @@ const Header = () => {
           Contact
         </a>
         <a
-          href="/cv.pdf"
+          href="https://drive.google.com/file/d/1dISeNSqf4GgD4xIeeCFdezswjLfGE5yc/view?usp=drive_link" target="_blank"
           className="inline-block border-2 border-orange-500 px-5 py-2 rounded-full hover:bg-orange-500 hover:text-white transition"
         >
           Download CV
@@ -131,70 +131,93 @@ const Header = () => {
 </header>
 
 
-    {/* // Home page */}
+    {/* Home page */}
+<section className="relative min-h-screen w-full overflow-hidden">
+  
+  {/* Background Image */}
+  <img
+    className="absolute inset-0 h-full w-full object-cover"
+    src="https://dizme.vercel.app/img/slider/1.jpg"
+    alt="Background"
+  />
 
-    <section className="relative h-screen w-full">
-      {/* Background Image */}
-      <img
-        className="absolute inset-0 h-full w-full"
-        src="https://dizme.vercel.app/img/slider/1.jpg"
-        alt="Background"
-      />
+  {/* Overlay */}
+  <div className="absolute inset-0 bg-white/70 md:bg-white/60"></div>
 
-      {/* Overlay (optional for readability) */}
-      <div className="absolute inset-0 bg-white/60"></div>
+  {/* Content */}
+  <div className="relative z-10 flex flex-col-reverse md:flex-row items-center justify-center md:justify-between min-h-screen px-5 sm:px-10 md:px-20 gap-10">
 
-      {/* Content Container */}
-      <div className="relative z-10 flex flex-col-reverse md:flex-row items-center justify-around h-full px-6 md:px-20">
-        
-        {/* Left Text Section */}
-        <div className="text-center md:text-left max-w-xl">
-          <h3 className="text-orange-500 text-xl font-semibold">Hello, I'm</h3>
-          <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mt-2">
-            Bansi <span className="text-gray-900">Vataliya</span>
-          </h1>
-          <h2 className="text-lg md:text-2xl mt-4">
-            A <span className="text-green-500 font-semibold">Web Developer</span> From{" "}
-            <span className="text-blue-500">India</span>
-          </h2>
-          <p className="mt-4 text-[#6f6b80] text-[16px] leading-relaxed">
-            I'm a web developer passionate about turning ideas into functional, engaging, 
-            and visually appealing web applications.
-          </p>
+    {/* Left Text Section */}
+    <div className="text-center md:text-left max-w-xl">
+      <h3 className="text-orange-500 text-lg md:text-xl font-semibold">
+        Hello, I'm
+      </h3>
 
-          {/* Buttons + Socials */}
-          <div className="mt-6 flex flex-col sm:flex-row items-center gap-6">
-            <button className="bg-orange-500 text-white px-6 py-3 rounded-full font-medium hover:bg-orange-600 transition duration-500">
-              About Me
-            </button>
+      <h1 className="text-3xl sm:text-4xl md:text-6xl font-bold text-gray-900 mt-2">
+        Bansi <span className="text-gray-900">Vataliya</span>
+      </h1>
 
-            <div className="flex gap-3 text-gray-700 text-xl">
-              <a href="#" className="hover:text-orange-500">
-                <i className="fab fa-facebook-f"></i>
-              </a>
-              <a href="https://x.com/BansiVataliya" target="blank" className="hover:text-orange-500">
-                <i className="fab fa-twitter"></i>
-              </a>
-              <a href="https://www.linkedin.com/in/bansi-vataliya-a13962220/" target="blank" className="hover:text-orange-500">
-                <i className="fab fa-linkedin-in"></i>
-              </a>
-              <a href="https://github.com/Bansi2706" target="blank" className="hover:text-orange-500">
-                <i class="fa-brands fa-github"></i>
-              </a>
-            </div>
-          </div>
-        </div>
+      <h2 className="text-base sm:text-lg md:text-2xl mt-4">
+        A <span className="text-green-500 font-semibold">Web Developer</span> From{" "}
+        <span className="text-blue-500">India</span>
+      </h2>
 
-        {/* Right Image Section */}
-        <div className="mb-10 md:mb-0">
-          <img
-            src={PortfolioImg}
-            alt="Profile"
-            className="w-56 sm:w-72 md:w-96 rounded-full shadow-lg"
-          />
+      <p className="mt-4 text-[#6f6b80] text-sm sm:text-base leading-relaxed">
+        I'm a web developer passionate about turning ideas into functional,
+        engaging, and visually appealing web applications.
+      </p>
+
+      {/* Buttons + Socials */}
+      <div className="mt-6 flex flex-col sm:flex-row items-center gap-6">
+        <button className="bg-orange-500 text-white px-6 py-3 rounded-full font-medium hover:bg-orange-600 transition duration-300">
+          About Me
+        </button>
+
+        <div className="flex gap-4 text-gray-700 text-xl">
+          <a href="#" className="hover:text-orange-500">
+            <i className="fab fa-facebook-f"></i>
+          </a>
+
+          <a
+            href="https://x.com/BansiVataliya"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-orange-500"
+          >
+            <i className="fab fa-twitter"></i>
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/bansi-vataliya-a13962220/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-orange-500"
+          >
+            <i className="fab fa-linkedin-in"></i>
+          </a>
+
+          <a
+            href="https://github.com/Bansi2706"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-orange-500"
+          >
+            <i className="fa-brands fa-github"></i>
+          </a>
         </div>
       </div>
-    </section>
+    </div>
+
+    {/* Right Image Section */}
+    <div className="flex justify-center">
+      <img
+        src={PortfolioImg}
+        alt="Profile"
+        className="w-40 sm:w-56 md:w-80 lg:w-96 rounded-full shadow-xl"
+      />
+    </div>
+  </div>
+</section>
 
     <Education/>
     <Skills/>
