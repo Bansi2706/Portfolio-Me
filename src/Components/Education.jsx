@@ -44,7 +44,7 @@ const Education = () => {
   ];
 
   return (
-    <section className="py-30 bg-[#FDFCFB]">
+    <section className="py-30 bg-[#FDFCFB]" id="education">
       <div className="container mx-auto px-6 md:px-16">
         {/* Heading */}
         <div className="text-center mb-12">

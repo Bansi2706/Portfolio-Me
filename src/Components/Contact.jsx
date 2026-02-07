@@ -2,7 +2,7 @@ import React from "react";
 
 const Contact = () => {
   return (
-    <section className="py-16 px-4 sm:px-6 lg:px-20 bg-white">
+    <section className="py-16 px-4 sm:px-6 lg:px-20 bg-white" id="contact">
       <div className="max-w-7xl mx-auto">
         
         {/* Heading */}
